@@ -25,9 +25,12 @@ int main ()
 	printf("%d ", ft_isascii(122));
 	printf("%d ", ft_isascii(67));
 	printf("%d\n", ft_isascii(200));
+	//strlen
 	printf("strlen test and this is a long string  \n");
 	printf("%d ", ft_strlen("test"));
 	printf("%d\n", ft_strlen("this is a long string"));
-
+	// to upper
+	printf("toupper  h \n");
+	printf("%c", ft_toupper('h'));
 
 }

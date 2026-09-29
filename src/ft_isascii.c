@@ -6,15 +6,15 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 14:45:52 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/09/29 14:48:07 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/09/29 15:30:05 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "lifbt.h"
+#include "libft.h"
 
-int	ft_isascii(char c)
+int	ft_isascii(int c)
 {
-	if (c >= 0 && c <= 122)
+	if (c >= 0 && c <= 127)
 		return (1);
 	else
 		return (0);

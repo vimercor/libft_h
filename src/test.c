@@ -31,6 +31,9 @@ int main ()
 	printf("%d\n", ft_strlen("this is a long string"));
 	// to upper
 	printf("toupper  h \n");
-	printf("%c", ft_toupper('h'));
+	printf("%c\n", ft_toupper('h'));
+	// to lower
+	printf("tolower  O \n");
+	printf("%c\n", ft_tolower('O'));
 
 }

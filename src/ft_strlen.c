@@ -6,13 +6,13 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 15:11:28 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/09/29 15:18:00 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/09/30 10:19:45 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_strlen(char *src)
+size_t	ft_strlen(const char *src)
 {
 	int	i;
 

@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 14:23:05 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/01 14:55:35 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/01 16:32:40 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,9 @@ int ft_tolower(int c);
 size_t ft_strlcpy(char *dest,const char *src,size_t n);
 size_t	ft_strlcat(char *dest, const char *src, size_t n);
 void	*ft_memcpy(void *dest, const void *src, size_t n);
+int	ft_strncmp(const char *s1, const char *s2, size_t n);
+
+
 
 
 #endif

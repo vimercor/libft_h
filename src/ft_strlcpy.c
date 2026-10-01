@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 17:31:54 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/09/30 13:05:26 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/01 15:43:54 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (src[i] != '\0' && i < (n - 1) && n > 0)

@@ -1,27 +1,17 @@
 CC = gcc
 CFLAGS = -Wall -Werror -Wextra
+NAME = libft.a
+SRC = $(wildcard *.c)
+OBJ = $(SRC:.c=.o)
 
-SRC = ft_isalnum  /
-	  ft_isalpha /
-	  ft_isascii /
-	  ft_isdigit /
-	  ft_isprint /
-	  ft_memcmp /
-	  ft_memcpy /
-	  ft_strlcat /
-	  ft_strlcpy /
-	  ft_strlen /
-	  ft_tolower /
-	  ft_toupper 
+all: $(NAME)
 
-all:
-	$(CC) $(CFLAGS) $(SRC).c  && $(CC) -o $(SRC).o
+$(NAME):$(OBJ)
+	ar rcs $(NAME) $(OBJ)
 
-test:
-	$(CC) $(CFLAGS) $(wildcard *.c) -o test.o
-
-tclean:
-	rm test.o
+%.o: %.c
+	$(CC) -c $(CFLAGS) $< -o $@
 
 clean:
-	rm $(SRC).o
+	rm -f $(OBJ) $(NAME)
+

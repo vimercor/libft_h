@@ -6,12 +6,11 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 15:09:12 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/01 16:10:14 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/03 10:49:49 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {

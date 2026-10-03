@@ -6,11 +6,11 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 11:48:16 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/01 14:54:33 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/03 10:49:43 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {

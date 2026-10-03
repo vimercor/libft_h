@@ -6,9 +6,11 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 16:42:14 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/01 17:05:21 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/03 10:50:00 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {

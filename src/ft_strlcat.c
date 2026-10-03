@@ -6,12 +6,11 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 13:08:14 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/01 15:44:32 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/03 10:49:39 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 size_t	ft_strlcat(char *dest, const char *src, size_t n)
 {

@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 13:08:14 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/03 10:49:39 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/03 13:58:40 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ size_t	ft_strlcat(char *dest, const char *src, size_t n)
 		destlen ++;
 	if (n == 0 || destlen >= n)
 		return (srclen + n);
-	while (src[i] != '\0' && (size_t)dest[destlen + i] < n -1)
+	while (src[i] != '\0' && destlen + i < n -1)
 	{
 		dest[destlen + i] = src [i];
 		i++;

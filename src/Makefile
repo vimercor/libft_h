@@ -1,4 +1,4 @@
-CC = gcc
+CC = cc
 CFLAGS = -Wall -Werror -Wextra
 NAME = libft.a
 SRC = $(wildcard *.c)
@@ -15,3 +15,7 @@ $(NAME):$(OBJ)
 clean:
 	rm -f $(OBJ) $(NAME)
 
+fclean: clean
+	rm -f $(NAME)
+
+#re:

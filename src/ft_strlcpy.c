@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 17:31:54 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/01 15:43:54 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/03 13:53:31 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,8 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 		dest[i] = src[i];
 		i++;
 	}
-	dest[i] = '\0';
+	if (n > 0)
+		dest[i] = '\0';
 	return (ft_strlen(src));
 }
 

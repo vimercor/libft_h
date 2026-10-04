@@ -17,13 +17,13 @@ char	*ft_strrchr(const char *str, int c)
 	size_t	strlen;
 
 	strlen = ft_strlen(str);
-	if (str[strlen + 1] == c)
-		return ((char *)&str[strlen +1]);
+	if (str[strlen] == (unsigned char)c)
+		return ((char *)&str[strlen]);
 	while (strlen > 0)
 	{
-		if (str[strlen] == c)
-			return ((char *)&str[strlen]);
 		strlen --;
+		if (str[strlen] == (unsigned char)c)
+			return ((char *)&str[strlen]);
 	}
 	return (NULL);
 }

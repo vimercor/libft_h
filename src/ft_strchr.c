@@ -12,18 +12,16 @@
 
 #include "libft.h"
 
-
-
-#include <stdio.h>
-
 char	*ft_strchr(const char *s, int c)
-{	
-	while (*s++ != c)
-	{	
-		
-		if (*s == c)
-			return ((char *)s);
+{
+	while (*s != '\0')
+	{
+		if (*s == (unsigned char)c)
+			return ((char *) s);
+		s++;
 	}
+	if (*s == (unsigned char)c)
+		return ((char *) s);
 	return (NULL);
 }
 
@@ -31,9 +29,7 @@ char	*ft_strchr(const char *s, int c)
 // int main()
 // {
 // 	char str[] = "Hello";
-
 // 	char x = 'z';
-
 // 	printf("%p\n", ft_strchr(str,x));
 // 	printf("%p\n", strchr(str,x));
 // }

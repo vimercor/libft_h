@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 16:09:51 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/09 13:05:48 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/09 17:36:58 by vito          ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,15 +27,23 @@ int	spaceidx(const char *nptr)
 }
 
 int	negativeidx(int i, const char *nptr)
-{
-	while (nptr[i] != '\0')
+{	
+	int cnt;
+	
+	cnt = 0;
+	while (nptr[i] != '\0' && cnt == 0)
 	{
-		if (nptr[i] == '-' || nptr[i] == '+')
+		while (nptr[i] == '-' || nptr[i] == '+')
+		{
 			i++;
-		else
-			break ;
+			cnt++;
+		}
+		break;
 	}
-	return (i);
+	if (cnt == 0 || cnt == 1)
+		return (i);
+	else
+		return (-1);
 }
 
 int	ft_atoi(const char *nptr)
@@ -53,6 +61,8 @@ int	ft_atoi(const char *nptr)
 		if (nptr[i] == '-')
 			sign = -1;
 		i = negativeidx(i, nptr);
+		if (i == -1)
+			return (0);
 		while (ft_isdigit(nptr[i]) == 1)
 		{
 			res = 10 * res + nptr[i] - '0';
@@ -78,4 +88,8 @@ int	ft_atoi(const char *nptr)
 // 	printf("---------------------\n");
 // 	printf("%d\n", ft_atoi("455"));
 // 	printf("%d\n", atoi("455"));
+// 	printf("---------------------\n");
+// 	printf("%d\n", ft_atoi("++55"));
+// 	printf("%d\n", atoi("++55"));
 // }
+

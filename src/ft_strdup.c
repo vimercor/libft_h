@@ -6,29 +6,28 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 13:37:35 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/07 14:06:40 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/09 13:22:29 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strdup(const char *s)
-{   
-    int i;    
-    i = 0;
-    
-    char *str =malloc(sizeof(char) * (ft_strlen((const char *)s) +1));
-    
-    if (str == NULL)
-        return NULL;
-    while(s[i] != '\0')
-    {  
-        str[i] = s[i];
-        i++;
-    }
-    str[i] = '\0';
-    
-    return (char *)str;
+char	*ft_strdup(const char *s)
+{
+	int		i;
+	char	*str;
+
+	i = 0;
+	str = malloc (sizeof(char) * (ft_strlen ((const char *)s) + 1));
+	if (str == NULL)
+		return (NULL);
+	while (s[i] != '\0')
+	{
+		str[i] = s[i];
+		i++;
+	}
+	str[i] = '\0';
+	return ((char *)str);
 }
 
 // #include <stdio.h>

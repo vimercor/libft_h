@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 11:47:55 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/05 13:00:34 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/09 13:12:41 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,21 +21,16 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	d = (unsigned char *)dest;
 	s = (unsigned char *)src;
 	i = 0;
-
-	
-	
-		while(n > 0 && d > s)
-		{	
-			n --;
-			d[n] = s[n];
-		}
-	
+	while (n > 0 && d > s)
+	{
+		n --;
+		d[n] = s[n];
+	}
 	while (i < n && d < s)
-	{	
+	{
 		d[i] = s[i];
 		i++;
 	}
-	
 	return (d);
 }
 
@@ -49,4 +44,3 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 //     printf("%s\n", str); // Output: "1123456789"
 //     return 0;
 // }
-

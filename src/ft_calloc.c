@@ -6,37 +6,30 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 15:40:04 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/07 16:00:16 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/09 13:10:12 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void *ft_calloc(size_t n, size_t size)
-{   
-    unsigned char *m;
-    size_t i;
+void	*ft_calloc(size_t n, size_t size)
+{
+	unsigned char	*m;
+	size_t			i;
 
-    i = 0;
-
-    if (size != 0 && n != 0 && n > SIZE_MAX / size )
-        return NULL;
-    
-    
-    m = (unsigned char *)malloc(n *size);
-
-    if (m == NULL)
-        return NULL;
-
-    while (i < (n * size))
-    {
-        m[i] = 0;
-        i++;
-    }
-
-    return (void *) m;
+	i = 0;
+	if (size != 0 && n != 0 && n > SIZE_MAX / size)
+		return (NULL);
+	m = (unsigned char *)malloc(n * size);
+	if (m == NULL)
+		return (NULL);
+	while (i < (n * size))
+	{
+		m[i] = 0;
+		i++;
+	}
+	return ((void *) m);
 }
-
 
 // #include <stdio.h>
 // int main(void)

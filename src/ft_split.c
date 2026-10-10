@@ -6,7 +6,7 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/08 16:06:32 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/09 13:18:44 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/10 12:42:11 by vito          ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,9 +80,10 @@ int	len_and_malloc(char **arr, char const *s, char c)
 		{
 			if (malloc_go_well(arr, position, len) == 0)
 				return (0);
+			ft_strlcpy(arr[position], s - len, len +1);
+			position ++;
 		}
-		ft_strlcpy(arr[position], s - len, len +1);
-		position ++;
+		
 		len = 0;
 	}
 	return (1);
@@ -111,7 +112,7 @@ char	**ft_split(char const *s, char c)
 // 	char	**result;
 // 	int		i;
 
-// 	result = ft_split("hello world", ' ');
+// 	result = ft_split("   lorem   ipsum dolor     sit amet, consectetur   adipiscing elit. Sed non risus. Suspendisse   ", ' ');
 // 	i = 0;
 // 	while (result && result[i])
 // 	{

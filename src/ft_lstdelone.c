@@ -6,19 +6,18 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 16:11:18 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 17:10:18 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 15:00:58 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_lstdelone(t_list *lst, void (*del)(void *))
+void	ft_lstdelone(t_list *lst, void (*del)(void *))
 {
-    if (lst == NULL || del == NULL)
-        return;
-    
-		del(lst->content);
-		free(lst);
+	if (lst == NULL || del == NULL)
+		return ;
+	del(lst->content);
+	free(lst);
 }
 
 // void del_content(void *content)

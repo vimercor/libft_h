@@ -6,21 +6,19 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 15:38:18 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 15:59:47 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 14:59:14 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list *ft_lstlast(t_list *lst)
+t_list	*ft_lstlast(t_list *lst)
 {
-    if (lst == NULL)
-        return (NULL);
-        
-    while (lst->next != NULL)
-        lst = lst->next;
-
-    return (lst);
+	if (lst == NULL)
+		return (NULL);
+	while (lst -> next != NULL)
+		lst = lst -> next;
+	return (lst);
 }
 
 // #include <stdio.h>
@@ -39,5 +37,4 @@ t_list *ft_lstlast(t_list *lst)
 //     ft_lstadd_front(&second,third);
 //     t_list *last = ft_lstlast(third);
 //     printf("%d", *(int *) last->content);
-    
 // }

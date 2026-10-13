@@ -6,24 +6,25 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 15:50:39 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 16:08:37 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 15:03:03 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_lstadd_back(t_list **lst, t_list *new)
+void	ft_lstadd_back(t_list **lst, t_list *new)
 {
-    t_list *last;
-    if (lst == NULL || new == NULL)
-        return;
-    if (*lst == NULL)
-    {
-        *lst = new;
-        return;
-    }
-    last = ft_lstlast(*lst);
-    last->next = new;    
+	t_list	*last;
+
+	if (lst == NULL || new == NULL)
+		return ;
+	if (*lst == NULL)
+	{
+		*lst = new;
+		return ;
+	}
+	last = ft_lstlast(*lst);
+	last->next = new;
 }
 
 // #include <stdio.h>

@@ -6,27 +6,25 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 17:15:33 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/13 12:50:40 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/13 15:00:14 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_lstiter(t_list *lst, void (*f)(void *))
+void	ft_lstiter(t_list *lst, void (*f)(void *))
 {
-    t_list *current;
-    t_list *nextlst;
+	t_list	*current;
+	t_list	*nextlst;
 
 	current = lst;
-
-    while (current != NULL)
-		{
-			nextlst = current->next;
-			f(current->content);
-			current = nextlst;
-		}
+	while (current != NULL)
+	{
+		nextlst = current->next;
+		f(current->content);
+		current = nextlst;
+	}
 }
-
 
 // #include <stdio.h>
 // void print_content(void *content)

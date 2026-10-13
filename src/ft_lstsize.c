@@ -6,23 +6,23 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 15:25:00 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 15:37:50 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 14:54:19 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_lstsize(t_list *lst)
+int	ft_lstsize(t_list *lst)
 {
-    int i;
-    i = 0;
-    while (lst != NULL)
-    {
-        i++;
-        lst = lst->next;
-    }
+	int	i;
 
-    return (i);
+	i = 0;
+	while (lst != NULL)
+	{
+		i++;
+		lst = lst->next;
+	}
+	return (i);
 }
 
 // #include <stdio.h>
@@ -36,5 +36,4 @@ int ft_lstsize(t_list *lst)
 //     t_list *second = ft_lstnew(&b);
 //     ft_lstadd_front(&first,second);
 //     printf("%d",ft_lstsize(first));
-    
 // }

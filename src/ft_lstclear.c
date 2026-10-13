@@ -6,27 +6,26 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 16:59:53 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/13 12:50:26 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/13 15:01:39 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_lstclear(t_list **lst, void (*del)(void*))
+void	ft_lstclear(t_list **lst, void (*del)(void*))
 {
-    t_list *current;
-    t_list *nextlst;
+	t_list	*current;
+	t_list	*nextlst;
 
 	current = *lst;
-    while (current != NULL)
-		{
-			nextlst = current->next;
-			del(current->content);
-			free(current);
-			current = nextlst;
-		}
+	while (current != NULL)
+	{
+		nextlst = current->next;
+		del(current->content);
+		free(current);
+		current = nextlst;
+	}
 }
-
 
 // void del_content(void *content)
 // {

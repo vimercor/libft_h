@@ -6,18 +6,18 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/10 11:31:42 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/10 11:55:02 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 14:44:52 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_putstr_fd(char *s, int fd)
+void	ft_putstr_fd(char *s, int fd)
 {
-    int strl;
+	int	strl;
 
-    strl = (int)ft_strlen(s);
-    write(fd,s,strl);
+	strl = (int)ft_strlen(s);
+	write (fd, s, strl);
 }
 
 // int main ()

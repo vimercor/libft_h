@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 11:48:16 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/13 14:17:19 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/13 14:53:37 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	i = 0;
 	newdest = dest;
 	newsrc = src;
-	
 	if (n == 0 || (dest == NULL && src == NULL))
 		return (newdest);
 	while (i < n)

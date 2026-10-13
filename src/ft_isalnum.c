@@ -6,13 +6,13 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 14:32:05 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/09/29 14:38:53 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/13 14:47:12 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isalnum(char c)
+int	ft_isalnum(int c)
 {
 	if ((c >= 65 && c <= 90) || (c >= 97 && c <= 122)
 		|| (c >= 48 && c <= 57))

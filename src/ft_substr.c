@@ -6,7 +6,7 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 16:20:32 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/13 14:26:58 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/13 14:40:37 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	if (substr == NULL)
 		return (NULL);
 	if (start >= slen)
-    return (substr);
+		return (substr);
 	c = 0;
 	while (s[start + c] != '\0' && c < len)
 	{
@@ -63,5 +63,4 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 //     printf("%s\n", ft_substr(str,start,len));
 //     printf(">%s<\n", ft_substr("1234567890", 2, 5));
 // 	printf(">%s<\n", ft_substr("", 1, 1));
-
 // }

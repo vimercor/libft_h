@@ -6,31 +6,30 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/09 17:37:55 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/09 18:02:15 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 14:41:54 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-    unsigned int i;
-    char *res;
-    
-    i = 0;
-    if (s == NULL)
-        return (NULL);
-    res = malloc(sizeof(char) * (ft_strlen(s) + 1));
-    if (res == NULL)
-        return (NULL);
-    while (s[i] != '\0')
-    {
-        res[i] = f(i,s[i]);
-        i++;
-    }
-    res[i] = '\0';
+	unsigned int	i;
+	char			*res;
 
-    return (res);
+	i = 0;
+	if (s == NULL)
+		return (NULL);
+	res = malloc(sizeof(char) * (ft_strlen(s) + 1));
+	if (res == NULL)
+		return (NULL);
+	while (s[i] != '\0')
+	{
+		res[i] = f(i, s[i]);
+		i++;
+	}
+	res[i] = '\0';
+	return (res);
 }
 
 // char test(unsigned int i, char c)

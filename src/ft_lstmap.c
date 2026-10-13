@@ -6,34 +6,33 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 17:24:27 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 17:37:01 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 14:56:49 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list *ft_lstmap(t_list *lst, void *(*f)(void *),void (*del)(void *))
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
-    t_list *newnode;
-    t_list *newlist;
+	t_list	*newnode;
+	t_list	*newlist;
 
-    if (lst == NULL || f == NULL)
+	if (lst == NULL || f == NULL)
 		return (NULL);
 	newlist = NULL;
 	newnode = NULL;
-    
-    while (lst != NULL)
-    {
-        newnode = ft_lstnew(f(lst->content));
-        if (newnode == NULL)
+	while (lst != NULL)
+	{
+		newnode = ft_lstnew(f(lst->content));
+		if (newnode == NULL)
 		{
 			ft_lstclear(&newlist, del);
 			return (NULL);
 		}
-        ft_lstadd_front(&newlist,newnode);
-        lst = lst->next;
-    }
-    return (newlist);
+		ft_lstadd_front(&newlist, newnode);
+		lst = lst->next;
+	}
+	return (newlist);
 }
 
 // #include <stdio.h>

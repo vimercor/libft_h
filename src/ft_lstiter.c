@@ -6,7 +6,7 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 17:15:33 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 17:21:12 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 12:50:40 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,6 @@ void ft_lstiter(t_list *lst, void (*f)(void *))
     t_list *current;
     t_list *nextlst;
 
-    if (lst == NULL || f == NULL)
-        return;
-    
 	current = lst;
 
     while (current != NULL)

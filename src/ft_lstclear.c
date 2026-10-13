@@ -6,7 +6,7 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/12 16:59:53 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/12 17:10:07 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 12:50:26 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,6 @@ void ft_lstclear(t_list **lst, void (*del)(void*))
     t_list *current;
     t_list *nextlst;
 
-    if (lst == NULL || del == NULL)
-        return;
-    
 	current = *lst;
     while (current != NULL)
 		{

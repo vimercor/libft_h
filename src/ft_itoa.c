@@ -6,17 +6,19 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/08 22:20:31 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/10 15:56:14 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 13:37:06 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t count_len(int n)
+size_t count_len(long n)
 {   
     size_t cnt;
     
     cnt = 0;
+    if (n == 0)
+        cnt = 1;
     if (n < 0)
         {
             n = n * -1;
@@ -30,15 +32,13 @@ size_t count_len(int n)
     return (cnt);
 }
 char *num_is_zero(char *numstr)
-{ 
+{   
     numstr[0] = '0';
     numstr[1] = '\0';
     return(numstr);
 }
-char *num_is_negative(int *n, char *numstr)
+char *num_is_negative(long *n, char *numstr)
 {   
-    if (*n == -2147483648)
-		return (numstr = "-2147483648");
     *n = *n * -1;
     numstr[0] = '-';
     return numstr;
@@ -47,9 +47,11 @@ char *ft_itoa(int n)
 {
     char *numstr;
     size_t cnt;
-    int *num;
+    long number;
+    long *num;
     
-    num = &n;
+    number = (long)n;
+    num = &number;
     cnt = count_len(*num);
     numstr = malloc(sizeof(char) * (cnt + 1));
     if (numstr == NULL)
@@ -68,11 +70,12 @@ char *ft_itoa(int n)
     return (numstr);
 }
 
-#include <stdio.h>
-int main ()
-{   
-    printf(" clen   %ld", count_len(669));
-    printf(" itoa   %s\n", ft_itoa(669));
-    printf(" itoa   %s\n", ft_itoa(-669));
-    printf(" itoa   %s\n", ft_itoa(0));
-}
+// #include <stdio.h>
+// int main ()
+// {   
+//     printf(" itoa   %s\n", ft_itoa(-2147483648));
+//     printf(" itoa   %s\n", ft_itoa(669));
+//     printf(" itoa   %s\n", ft_itoa(-2147483648));
+//     printf(" itoa   %s\n", ft_itoa(22993939));
+//     printf(" itoa   %s\n", ft_itoa(0));
+// }

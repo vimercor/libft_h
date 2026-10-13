@@ -6,7 +6,7 @@
 /*   By: vimercor <vimercor@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 16:09:51 by vimercor      #+#    #+#                 */
-/*   Updated: 2026/10/09 17:36:58 by vito          ########   odam.nl         */
+/*   Updated: 2026/10/13 14:35:18 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,9 +27,9 @@ int	spaceidx(const char *nptr)
 }
 
 int	negativeidx(int i, const char *nptr)
-{	
-	int cnt;
-	
+{
+	int	cnt;
+
 	cnt = 0;
 	while (nptr[i] != '\0' && cnt == 0)
 	{
@@ -38,7 +38,7 @@ int	negativeidx(int i, const char *nptr)
 			i++;
 			cnt++;
 		}
-		break;
+		break ;
 	}
 	if (cnt == 0 || cnt == 1)
 		return (i);
@@ -92,4 +92,3 @@ int	ft_atoi(const char *nptr)
 // 	printf("%d\n", ft_atoi("++55"));
 // 	printf("%d\n", atoi("++55"));
 // }
-

@@ -6,7 +6,7 @@
 /*   By: vito <vito@student.codam.nl>                 +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 16:20:32 by vito          #+#    #+#                 */
-/*   Updated: 2026/10/09 13:50:22 by vimercor      ########   odam.nl         */
+/*   Updated: 2026/10/13 14:26:58 by vimercor      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ char	*malloc_be_good(unsigned int start, size_t slen, size_t len)
 {
 	char	*substr;
 
-	if (start > slen)
+	if (start >= slen)
 	{
 		substr = malloc (sizeof(char));
 		if (substr == NULL)
@@ -40,6 +40,10 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 
 	slen = ft_strlen(s);
 	substr = malloc_be_good(start, slen, len);
+	if (substr == NULL)
+		return (NULL);
+	if (start >= slen)
+    return (substr);
 	c = 0;
 	while (s[start + c] != '\0' && c < len)
 	{
@@ -58,4 +62,6 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 //     size_t len = 6;
 //     printf("%s\n", ft_substr(str,start,len));
 //     printf(">%s<\n", ft_substr("1234567890", 2, 5));
+// 	printf(">%s<\n", ft_substr("", 1, 1));
+
 // }

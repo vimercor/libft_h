@@ -13,9 +13,11 @@ $(NAME):$(OBJ)
 	$(CC) -c $(CFLAGS) $< -o $@
 
 clean:
-	rm -f $(OBJ) $(NAME)
+	rm -f $(OBJ)
 
 fclean: clean
 	rm -f $(NAME)
 
-#re:
+re: fclean all
+
+.PHONY: all clean fclean re
